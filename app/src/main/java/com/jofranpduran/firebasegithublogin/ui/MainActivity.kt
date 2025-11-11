@@ -1,4 +1,4 @@
-package com.jofranpduran.firebasegithublogin
+package com.jofranpduran.firebasegithublogin.ui
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
